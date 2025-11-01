@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weekly Devotional Viewer — All-in-One</title>
+<meta name="color-scheme" content="light dark">
+<style>
+  :root{ --bg:#f9fafc; --fg:#1f2937; --brand:#3d63ff; --muted:#6b7280; --chip:#e7ebff; --card:#ffffff; --border:#e5e7eb; }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0b1020; --fg:#e5e7eb; --brand:#7aa2ff; --muted:#9ca3af; --chip:#1a244a; --card:#0f172a; --border:#1f2937; }
+  }
+  *{box-sizing:border-box}
+  body{ margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif; background:var(--bg); color:var(--fg); line-height:1.6; }
+  header{ position:sticky; top:0; z-index:10; backdrop-filter:saturate(120%) blur(10px); background:color-mix(in srgb, var(--card) 85%, transparent); border-bottom:1px solid var(--border); }
+  .wrap{max-width:900px; margin:0 auto; padding:1rem;}
+  .headline{display:flex; align-items:flex-start; gap:1rem; padding:.25rem 0;}
+  .headline h1{margin:.1rem 0 .2rem 0; font-size:clamp(1.25rem, 2.5vw, 1.8rem); line-height:1.1}
+  .meta{color:var(--muted); font-weight:500}
+  .toc{ display:flex; flex-wrap:wrap; gap:.5rem; padding:.5rem 0 1rem 0; }
+  .toc a{ text-decoration:none; color:var(--brand); background:var(--chip); padding:.35rem .6rem; border-radius:999px; font-weight:600; font-size:.9rem; border:1px solid color-mix(in srgb, var(--brand) 20%, transparent); }
+  main{max-width:900px; margin:0 auto; padding:1rem;}
+  article{ background:var(--card); border:1px solid var(--border); border-radius:16px; padding:1.1rem 1.1rem 1.2rem; margin:0 0 1rem 0; box-shadow:0 0 0 rgba(0,0,0,0);}
+  article h2{margin-top:.2rem;}
+  .reads a{ display:inline-block; margin:.2rem .3rem .2rem 0; text-decoration:none; background:var(--chip); color:var(--brand); padding:.2rem .5rem; border-radius:8px; font-weight:600; border:1px solid color-mix(in srgb, var(--brand) 20%, transparent); }
+  .reflection{ background:color-mix(in srgb, var(--chip) 65%, var(--card) 35%); border:1px dashed var(--border); padding:.75rem; border-radius:12px; margin-top:.75rem; }
+  .footer-note{color:var(--muted); font-size:.95rem; text-align:center; padding:1rem 0 2rem}
+  .md :is(h1,h2,h3){line-height:1.2}
+  .md h1{font-size:1.6rem}
+  .md h2{font-size:1.35rem}
+  .md h3{font-size:1.1rem}
+  .md p{margin:.6rem 0}
+  .md ul{padding-left:1.15rem}
+  .md hr{border:0; border-top:1px solid var(--border); margin:1.5rem 0}
+  .sr-only{position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="headline">
+      <div>
+        <h1 id="title">Weekly Devotional</h1>
+        <div id="dates" class="meta">Rendering…</div>
+      </div>
+    </div>
+    <nav id="toc" class="toc" aria-label="Days of the week"></nav>
+  </div>
+</header>
+
+<main>
+  <div id="all-content" class="md" aria-live="polite"></div>
+  <p class="footer-note">All entries for the week are shown on this page. Use the chips above to jump to a specific day.</p>
+</main>
+
+<!-- Raw Markdown embedded directly (no fetch needed) -->
+<script id="md-source" type="text/markdown">
+# Weekly Devotional: Bridging the Racial Divide  
+📆 November 2–8, 2025  
+_Supplemental Reflections on Acts 10 – God’s Borderless Grace_  
+
+---
+
+# Sunday (November 2)
+## Title: The God Who Crosses Boundaries  
+**Read:**  
+- [Acts 10:1–4](https://www.biblegateway.com/passage/?search=Acts+10%3A1-4&version=NIV)  
+- [Romans 2:11](https://www.biblegateway.com/passage/?search=Romans+2%3A11&version=NIV)  
+
+### Devotional Thought  
+Before Peter ever arrived in Caesarea, God was already working in Cornelius’s life. Cornelius prayed faithfully, gave generously, and sought God long before meeting an apostle. This moment reminds us that the Holy Spirit often moves in the margins, preparing hearts we have not yet met.  
+
+Too often we assume we must “bring God” to others. Acts 10 shows us the reverse—God invites us to join what He’s already doing. Cornelius was not converted *to* faith; he was recognized *within* God’s grace. Our task is not to decide who belongs, but to notice where God’s fingerprints already are.  
+
+**Reflection:**  
+_Example: Where might God already be working around me—through people or communities I’ve never thought to include?_  
+
+---
+
+# Monday (November 3)
+## Title: When Vision Meets Bias  
+**Read:**  
+- [Acts 10:9–16](https://www.biblegateway.com/passage/?search=Acts+10%3A9-16&version=NIV)  
+- [Jonah 1:1–3](https://www.biblegateway.com/passage/?search=Jonah+1%3A1-3&version=NIV)  
+
+### Devotional Thought  
+Peter’s rooftop vision broke every category he thought was holy. A sheet filled with “unclean” animals descended from heaven, accompanied by the shocking command: “Get up, Peter. Kill and eat.” Like Jonah, Peter resisted. His identity was wrapped in his purity. But God wasn’t asking him to abandon truth—He was expanding it.  
+
+The repetition of the vision three times reveals how patient God is with our stubborn hearts. Transformation takes time, and God doesn’t shame us into change—He invites us into revelation. When we cling to rules that once defined faith, God whispers, “Do not call impure what I have made clean.”  
+
+**Reflection:**  
+_Example: What long-held assumptions might God be asking me to release so I can better reflect His inclusive grace?_  
+
+---
+
+# Tuesday (November 4)
+## Title: The Holy Disruption  
+**Read:**  
+- [Acts 10:19–29](https://www.biblegateway.com/passage/?search=Acts+10%3A19-29&version=NIV)  
+- [Galatians 2:11–14](https://www.biblegateway.com/passage/?search=Galatians+2%3A11-14&version=NIV)  
+
+### Devotional Thought  
+While Peter pondered his vision, God’s Spirit interrupted: “Three men are looking for you—go with them.” It was not just an errand; it was a disruption. These men were Gentiles—outsiders Peter was raised to avoid. Yet the Spirit was calling him to cross not just a city border, but the border of his own prejudice.  
+
+Discomfort is often the birthplace of obedience. Peter’s walk from Joppa to Caesarea marked one of the most transformative journeys in Scripture—because it changed him as much as it changed Cornelius. True discipleship doesn’t mean comfort with God’s plans; it means surrender to God’s surprises.  
+
+**Reflection:**  
+_Example: What if my next act of obedience feels like disruption rather than peace? How might God be reshaping me through that?_  
+
+---
+
+# Wednesday (November 5)
+## Title: God Shows No Favoritism  
+**Read:**  
+- [Acts 10:34–35](https://www.biblegateway.com/passage/?search=Acts+10%3A34-35&version=NIV)  
+- [Deuteronomy 10:17–19](https://www.biblegateway.com/passage/?search=Deuteronomy+10%3A17-19&version=NIV)  
+
+### Devotional Thought  
+Standing before Cornelius’s household, Peter declared a truth that had been written in Scripture all along but buried under centuries of exclusivity: “God does not show favoritism.” This was Peter’s repentance wrapped in revelation. He realized that God’s family extends beyond tribe, nationality, or heritage—it is a fellowship formed by faith.  
+
+The cross dismantled every hierarchy humans had built. Grace does not conform to culture; it confronts it. God’s impartiality is not cold justice—it is passionate love expressed without bias. For the church today, Peter’s awakening remains our calling: to be a people without prejudice, united by Christ’s unbounded mercy.  
+
+**Reflection:**  
+_Example: How does my faith community reflect—or resist—God’s radical impartiality?_  
+
+---
+
+# Thursday (November 6)
+## Title: The Spirit That Unites  
+**Read:**  
+- [Acts 10:44–48](https://www.biblegateway.com/passage/?search=Acts+10%3A44-48&version=NIV)  
+- [Joel 2:28](https://www.biblegateway.com/passage/?search=Joel+2%3A28&version=NIV)  
+
+### Devotional Thought  
+Before Peter could finish preaching, the Holy Spirit fell on the Gentiles. Heaven broke protocol again. This moment wasn’t just an event—it was an equalizer. The same Spirit that had filled Jewish believers at Pentecost now rested on outsiders.  
+
+The astonishment of the Jewish followers reveals how narrow human expectations of grace can be. But the Spirit is not limited by ethnicity, denomination, or background. God’s power does not trickle—it floods, washing over everyone willing to receive it.  
+
+When the Spirit moves, it always moves toward unity. He builds bridges faster than we build walls. Our calling is to follow the flow of His grace, not restrict it.  
+
+**Reflection:**  
+_Example: How can I better celebrate God’s Spirit when He works in people whose faith expression looks different from mine?_  
+
+---
+
+# Friday (November 7)
+## Title: Becoming the Good News  
+**Read:**  
+- [Matthew 5:14–16](https://www.biblegateway.com/passage/?search=Matthew+5%3A14-16&version=NIV)  
+- [Acts 11:1–3](https://www.biblegateway.com/passage/?search=Acts+11%3A1-3&version=NIV)  
+
+### Devotional Thought  
+When Peter returned to Jerusalem, his inclusion of Gentiles was met with criticism: “You went into the house of uncircumcised men and ate with them!” Even miracles can’t silence prejudice overnight. But Peter’s reply was simple—he testified to what God had done.  
+
+The greatest defense of grace is a transformed life. Jesus didn’t say, “Explain your light.” He said, “Let your light shine.” When our actions radiate mercy, we preach louder than any sermon could.  
+
+To become the good news means embodying God’s message of reconciliation, even when others misunderstand. It’s not about being right—it’s about being real with God’s heart for all people.  
+
+**Reflection:**  
+_Example: How can my daily actions this week illuminate the gospel more clearly than my words?_  
+
+---
+
+# Sabbath (November 8)
+## Title: The Heart God Heals  
+**Read:**  
+- [Psalm 139:23–24](https://www.biblegateway.com/passage/?search=Psalm+139%3A23-24&version=NIV)  
+- [Acts 10:28](https://www.biblegateway.com/passage/?search=Acts+10%3A28&version=NIV)  
+
+### Devotional Thought  
+At the end of Acts 10, Cornelius and his family are baptized—but the real miracle happens in Peter’s heart. He confesses, “God has shown me that I should not call anyone impure or unclean.” That single sentence signals an inner revolution. God had changed not just Peter’s mission, but his mindset.  
+
+Faith always involves inner transformation. It’s easier to preach inclusion than to practice it, to quote Scripture than to live it. Yet God patiently searches our hearts, not to condemn, but to cleanse.  
+
+When we allow Him to expose our hidden biases, healing begins—not only for us, but for everyone touched by our renewed love. Peter’s story ends with a wider embrace. Ours can too.  
+
+**Reflection:**  
+_Example: What boundaries in my heart still need the healing touch of God’s Spirit today?_  
+
+---
+
+## ✨ Closing Thought
+Acts 10 is not just history—it’s a mirror. Each of us is Peter on that rooftop, Cornelius at that altar, and the church learning to love without labels.  
+The same Spirit that united them is calling us to do the same today.
+
+</script>
+
+<!-- Marked.js for Markdown rendering -->
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script>
+(function(){
+  // Minimal regex fallback if Marked isn't available
+  function poorMansMarkdown(md){
+    let html = md.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    html = html.replace(/^###\s+(.*)$/gm,'<h3>$1</h3>')
+               .replace(/^##\s+(.*)$/gm,'<h2>$1</h2>')
+               .replace(/^#\s+(.*)$/gm,'<h1>$1</h1>')
+               .replace(/^[-*_]{3,}\s*$/gm,'<hr />')
+               .replace(/^(\s*)[-*+]\s+(.*)$/gm,'$1<li>$2</li>')
+               .replace(/(?:<li>.*<\/li>\n?)+/g, m => '<ul>' + m + '</ul>')
+               .replace(/(^|\n)([^<\n][^\n]*)/g,'$1<p>$2</p>');
+    return html;
+  }
+
+  const container = document.getElementById('all-content');
+  const raw = document.getElementById('md-source').textContent;
+
+  let html = '';
+  if (window.marked) {
+    try {
+      marked.setOptions({mangle:false, headerIds:true, headerPrefix:'wk-'});
+      html = marked.parse(raw);
+    } catch(e){
+      html = poorMansMarkdown(raw);
+    }
+  } else {
+    html = poorMansMarkdown(raw);
+  }
+  container.innerHTML = html;
+
+  // Title/date extraction
+  const firstH1 = container.querySelector('h1');
+  if(firstH1){
+    document.getElementById('title').textContent = firstH1.textContent.trim();
+    firstH1.classList.add('sr-only');
+  }
+  const pAfterH1 = container.querySelector('h1 + p');
+  if(pAfterH1 && (/\d{4}|📆/.test(pAfterH1.textContent))){
+    document.getElementById('dates').textContent = pAfterH1.textContent.trim();
+  } else {
+    document.getElementById('dates').textContent = '';
+  }
+
+  // Build TOC & wrap day sections
+  const dayNames = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Sabbath','Saturday'];
+  const headings = [...container.querySelectorAll('h1, h2')];
+  const days = headings.filter(h => dayNames.some(d => new RegExp('^'+d+'\\b','i').test(h.textContent)));
+  const toc = document.getElementById('toc');
+  toc.innerHTML = '';
+  days.forEach(h => {
+    if(!h.id){
+      h.id = h.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,'');
+    }
+    const a = document.createElement('a');
+    a.href = '#' + h.id;
+    a.textContent = h.textContent.replace(/^#?\s*/,'').trim().split('\n')[0];
+    toc.appendChild(a);
+
+    const card = document.createElement('article');
+    h.before(card);
+    card.appendChild(h);
+    let sib = card.nextSibling;
+    while(sib && !(sib.tagName && /H1|H2/.test(sib.tagName))){
+      const next = sib.nextSibling;
+      card.appendChild(sib);
+      sib = next;
+    }
+  });
+})();
+</script>
+</body>
+</html>
+
+<!-- Injected by ChatGPT: shorten sticky header TOC chips to weekday names -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  try {
+    // Find likely TOC anchors that point to sections via href="#..."
+    const anchors = Array.from(document.querySelectorAll('a[href^="#"]'));
+    anchors.forEach(a => {
+      const targetId = a.getAttribute('href').slice(1);
+      if (!targetId) return;
+      const target = document.getElementById(targetId);
+      // Use the target header's text if available; otherwise fallback to the anchor's current text
+      const text = (target && (target.textContent || target.innerText)) || a.textContent || '';
+      const m = text.match(/^(Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Sabbath|Saturday)\b/i);
+      if (m) {
+        // Normalize casing to Title Case for consistency
+        const day = m[1].charAt(0).toUpperCase() + m[1].slice(1).toLowerCase();
+        a.textContent = day;
+        // Optional: add an accessible label preserving the original full text
+        if (text && text.trim() !== day) {
+          a.setAttribute('aria-label', text.trim());
+          a.setAttribute('title', text.trim());
+        }
+      }
+    });
+  } catch (e) {
+    console.warn('Weekday TOC shortener failed:', e);
+  }
+});
+</script>
